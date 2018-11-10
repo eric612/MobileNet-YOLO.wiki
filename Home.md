@@ -1,0 +1,35 @@
+## Build
+1. Install [dependency](https://docs.google.com/document/d/1n-WVIOrqadoIiRD-PW7RGb5LKOKP0y0Pms7svbZ3Zqw/edit)
+2. Following below command
+```
+> git clone https://github.com/eric612/MobileNet-YOLO.git 
+> cd $MobileNet-YOLO_root/
+> mkdir build`
+> cd build
+> cmake ..
+> make -j4
+> make pycaffe
+```
+
+## Run demo 
+```
+> cd $caffe_root/
+> sh demo_yolo_lite.sh
+```
+
+## Training
+Download [lmdb](https://drive.google.com/open?id=19pBP1NwomDvm43xxgDaRuj_X4KubwuCZ)
+
+Unzip into $caffe_root/ 
+
+Please check the path exist "$caffe_root\examples\VOC0712\VOC0712_trainval_lmdb" and "$caffe_root\examples\VOC0712\VOC0712_test_lmdb"
+
+Download [pre-trained weights](https://drive.google.com/file/d/1bXZtB_wZBu1kOeagYtZgsjLq2CX0BGFD/view?usp=sharing), and save at $caffe_root\models\MobileNet
+
+```
+> cd $caffe_root/
+> sh train_yolov3_lite.sh
+```
+### Create lmdb
+[How to generate train data](https://github.com/eric612/MobileNet-YOLO/issues/24)
+
