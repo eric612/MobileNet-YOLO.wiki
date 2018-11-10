@@ -32,7 +32,7 @@ Download [pre-trained weights](https://drive.google.com/file/d/1bXZtB_wZBu1kOeag
 ```
 ### Train your own dataset
 
-[How to generate create lmdb](https://github.com/eric612/MobileNet-YOLO/issues/24)
+[How to create lmdb](https://github.com/eric612/MobileNet-YOLO/issues/24)
 
 [Generate anchors to increase performance](https://github.com/lars76/kmeans-anchor-boxes)
 
