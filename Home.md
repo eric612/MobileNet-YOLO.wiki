@@ -30,6 +30,10 @@ Download [pre-trained weights](https://drive.google.com/file/d/1bXZtB_wZBu1kOeag
 > cd $caffe_root/
 > sh train_yolov3_lite.sh
 ```
-### Create lmdb
-[How to generate train data](https://github.com/eric612/MobileNet-YOLO/issues/24)
+### Train your own dataset
+
+[How to generate create lmdb](https://github.com/eric612/MobileNet-YOLO/issues/24)
+
+[Generate anchors to increase performance](https://github.com/lars76/kmeans-anchor-boxes)
+
 
