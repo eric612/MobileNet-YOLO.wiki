@@ -16,8 +16,6 @@
 > cd $caffe_root/
 > sh demo_yolo_lite.sh
 ```
-If load success , you can see the image window like this 	
-![alt tag](00002.jpg)
 
 ## Training
 Download [lmdb](https://drive.google.com/open?id=19pBP1NwomDvm43xxgDaRuj_X4KubwuCZ)
