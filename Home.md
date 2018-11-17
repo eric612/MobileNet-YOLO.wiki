@@ -1,5 +1,5 @@
 ## Build
-1. Install [dependency](https://docs.google.com/document/d/1n-WVIOrqadoIiRD-PW7RGb5LKOKP0y0Pms7svbZ3Zqw/edit)
+1. Install [dependency](https://github.com/eric612/MobileNet-YOLO/wiki/Install-dependency)
 2. Following below command
 ```
 > git clone https://github.com/eric612/MobileNet-YOLO.git 
