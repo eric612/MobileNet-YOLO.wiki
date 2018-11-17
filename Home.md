@@ -23,7 +23,9 @@ Download [lmdb](https://drive.google.com/open?id=19pBP1NwomDvm43xxgDaRuj_X4Kubwu
 Unzip into $caffe_root/ 
 
 Please check the path exist 
+
 "$caffe_root\examples\VOC0712\VOC0712_trainval_lmdb"
+
 "$caffe_root\examples\VOC0712\VOC0712_test_lmdb"
 
 Download [pre-trained weights](https://drive.google.com/file/d/1bXZtB_wZBu1kOeagYtZgsjLq2CX0BGFD/view?usp=sharing), and save at $caffe_root\models\MobileNet
