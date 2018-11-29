@@ -32,3 +32,14 @@ This type may break k-mean anchors rule and effect accuracy about 1% in my test
 ## Warm up training
 
 If solver type set to "SGD" , you may need set learning rate policy like [this](https://github.com/eric612/Yolo-Model-Zoo/blob/master/Pva/solver.prototxt)
+
+## Pre-trained weights and batch size
+
+If pre-trained weights use 
+
+* Classification model (like imagenet)
+  batch size set to 64 at least 
+
+* Detection model (like ms-coco)
+  batch size set to 16 at least (when training "PASCAL-VOC")
+  batch size set to 32 at least (when training "MS-COCO") , recommend to 64
