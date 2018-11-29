@@ -41,5 +41,7 @@ If pre-trained weights use
   batch size set to 64 at least 
 
 * Detection model (like ms-coco)
+
   batch size set to 16 at least (when training "PASCAL-VOC")
+
   batch size set to 32 at least (when training "MS-COCO") , recommend to 64
