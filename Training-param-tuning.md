@@ -12,7 +12,7 @@ https://github.com/eric612/MobileNet-YOLO/issues/29
 
 ##  Adaptive aspect ratio
 
-This type may break k-mean anchors rule 
+This type may break k-mean anchors rule and effect accuracy about 1% in my test
 
 * Set preprocessing resize mode to "WARP"
 * Expand param set to {VOC:4.0 , COCO:1.5 , ...}
