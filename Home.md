@@ -40,4 +40,6 @@ Download [pre-trained weights](https://drive.google.com/file/d/1bXZtB_wZBu1kOeag
 
 [Generate anchors to increase performance](https://github.com/lars76/kmeans-anchor-boxes)
 
+[param-tuning](https://github.com/eric612/MobileNet-YOLO/wiki/Training-param-tuning)
+
 [An example python code to generate yolo prototxt](https://github.com/eric612/MnasNet-caffe/blob/master/testnet.py)
