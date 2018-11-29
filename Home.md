@@ -38,8 +38,8 @@ Download [pre-trained weights](https://drive.google.com/file/d/1bXZtB_wZBu1kOeag
 
 [How to create lmdb](https://github.com/eric612/MobileNet-YOLO/issues/24)
 
-[Generate anchors to increase performance](https://github.com/lars76/kmeans-anchor-boxes)
+[Parameter-tuning](https://github.com/eric612/MobileNet-YOLO/wiki/Training-param-tuning)
 
-[param-tuning](https://github.com/eric612/MobileNet-YOLO/wiki/Training-param-tuning)
+[Generate anchors to increase performance](https://github.com/lars76/kmeans-anchor-boxes)
 
 [An example python code to generate yolo prototxt](https://github.com/eric612/MnasNet-caffe/blob/master/testnet.py)
