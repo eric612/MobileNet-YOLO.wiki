@@ -51,8 +51,8 @@ If pre-trained weights use
 
 ## Loss do not convergence
 
-You can try below training technology
+You can try below training technology , and experiment several times
 
 * Set larger batch size
 * Set lr_mult:0.1 or 0.2 and also decay_mult at first 1 ~ x layers (x is 10 for MobileNet) , base on your backbone network
-* Changes solver type to "SGD"
+* Changes solver type 
