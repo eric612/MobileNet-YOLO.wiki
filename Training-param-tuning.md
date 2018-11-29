@@ -1,6 +1,6 @@
 ## Training param in prototxt
 
-There has two types data augmentation method for different application
+There has two types data augmentation method for different application , for example , I will choose adaptive aspect ratio in fisheye video which make pixel level geometry distortion 
 
 https://github.com/eric612/MobileNet-YOLO/issues/29
 
