@@ -44,6 +44,6 @@ If pre-trained weights use
 
   total_batch_size = iter_size * batch_size 
 
-  total_batch_size set to 16 at least                        (when training "PASCAL-VOC")
+  total_batch_size set to 16 at least                        ("PASCAL-VOC")
 
-  total_batch_size set to 32 at least , recommend to 64      (when training "MS-COCO")
+  total_batch_size set to 32 at least , recommend to 64      ("MS-COCO")
