@@ -37,12 +37,12 @@ If solver type set to "SGD" , you may need set learning rate policy like [this](
 
 If pre-trained weights use 
 
+total_batch_size = iter_size * batch_size 
+
 * Classification model (like imagenet)
   batch size set to 64 at least 
 
 * Detection model (like ms-coco)
-
-  total_batch_size = iter_size * batch_size 
 
   total_batch_size set to 16 at least                        ("PASCAL-VOC")
 
