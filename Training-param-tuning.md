@@ -40,6 +40,7 @@ total_batch_size = iter_size * batch_size
 If pre-trained weights use 
 
 * Classification model (like imagenet)
+
   batch size set to 64 at least 
 
 * Detection model (like ms-coco)
