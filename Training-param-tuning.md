@@ -31,4 +31,4 @@ This type may break k-mean anchors rule and effect accuracy about 1% in my test
 
 ## Warm up training
 
-If solve type set to "SGD" , you may need set learning rate policy like [this](https://github.com/eric612/Yolo-Model-Zoo/blob/master/Pva/solver.prototxt)
+If solver type set to "SGD" , you may need set learning rate policy like [this](https://github.com/eric612/Yolo-Model-Zoo/blob/master/Pva/solver.prototxt)
