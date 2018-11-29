@@ -53,7 +53,7 @@ If pre-trained weights use
 
 You can try below training technology 
 
-* Decrease expand_param and jitter scale
+* Decrease/Increase expand_param and jitter scale
 * Set larger batch size
 * Set lr_mult:0.1 or 0.2 and also decay_mult at first 1 ~ x layers (x is 10 for MobileNet) , base on your backbone network
 * Changes solver type 
