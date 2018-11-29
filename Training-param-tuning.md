@@ -35,9 +35,9 @@ If solver type set to "SGD" , you may need set learning rate policy like [this](
 
 ## Pre-trained weights and batch size
 
-If pre-trained weights use 
-
 total_batch_size = iter_size * batch_size 
+
+If pre-trained weights use 
 
 * Classification model (like imagenet)
   batch size set to 64 at least 
