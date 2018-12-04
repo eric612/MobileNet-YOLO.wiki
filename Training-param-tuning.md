@@ -8,7 +8,7 @@ For example , I will choose adaptive aspect ratio in fisheye videos which were p
 
 ##  keep aspect ratio
 
-This type make decrease accuracy when input size < 416 (compare with non keep aspect ratio)
+This type may decrease accuracy when input size < 416 (compare with non keep aspect ratio)
 
 * Set preprocessing resize mode to "FIT_LARGE_SIZE_AND_PAD"
 * Inference use "FIT_LARGE_SIZE_AND_PAD" resize
