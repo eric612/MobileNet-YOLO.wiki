@@ -9,7 +9,7 @@ For example , I will choose adaptive aspect ratio in fisheye videos which were p
 ##  keep aspect ratio
 
 * Set preprocessing resize mode to "FIT_LARGE_SIZE_AND_PAD"
-* Remove all expand param 
+* Remove all expand param or set small scales
 * Inference use "FIT_LARGE_SIZE_AND_PAD" resize
 
 ##  Adaptive aspect ratio
