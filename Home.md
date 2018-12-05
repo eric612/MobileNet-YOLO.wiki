@@ -43,3 +43,9 @@ Download [pre-trained weights](https://drive.google.com/file/d/1bXZtB_wZBu1kOeag
 [Generate anchors to increase performance](https://github.com/AlexeyAB/darknet/blob/master/scripts/gen_anchors.py)
 
 [An example python code to generate yolo prototxt](https://github.com/eric612/MnasNet-caffe/blob/master/testnet.py)
+
+### Issue
+
+Here has some issue which I'm not sure my implement were correct , if you have answers , please let me know
+
+1. Multiple resolution training : inference at resolution 608 do not get more higher accuracy
