@@ -15,7 +15,7 @@ This type may decrease accuracy when input size < 416 (compare with non keep asp
 
 ##  Adaptive aspect ratio
 
-This type may break k-mean anchors rule and effect accuracy about 1% in my test
+This type may break k-mean anchors rule and effect accuracy about ±1% in my test
 
 * Set preprocessing resize mode to "WARP"
 * Expand param set to {VOC:4.0 , COCO:1.5 , ...}
