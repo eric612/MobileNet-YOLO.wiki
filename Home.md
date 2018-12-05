@@ -46,6 +46,6 @@ Download [pre-trained weights](https://drive.google.com/file/d/1bXZtB_wZBu1kOeag
 
 ### Issue
 
-Here has some issue which I'm not sure my implement were correct , if you have answers , please let me know
+Here has some issue which I'm not sure my implement was correct , if you have answers , please let me know
 
 1. Multiple resolution training : inference at resolution 608 do not get more higher accuracy
