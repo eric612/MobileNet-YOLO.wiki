@@ -20,15 +20,6 @@ This type may break k-mean anchors rule and effect accuracy about ±1% in my tes
 * Set preprocessing resize mode to "WARP"
 * Expand param set to {VOC:4.0 , COCO:1.5 , ...}
 * Inference use "WARP" resize
-* For advance , modify [jitter](https://github.com/eric612/MobileNet-YOLO/blob/master/src/caffe/util/sampler.cpp) code 
-
-  unmark 
-
-  `caffe_rng_uniform(1, 1.0f - jitter, 1.0f, &img_h) `
-
-  and mark 
-
-  `img_h = img_w;`
 
 ## Warm up training
 
@@ -54,7 +45,7 @@ If pre-trained weights use
 
 You can try below training technology 
 
-* Decrease/Increase expand_param and jitter scale
+* Decrease/Increase expand_param , batch sampler or jitter scale (data augmentation)
 * Set larger batch size
 * Set lr_mult:0.1 or 0.2 and also decay_mult at first 0 ~ x layers (x is 10 for MobileNet) , base on your backbone network
 * Changes solver type 
