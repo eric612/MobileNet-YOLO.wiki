@@ -28,7 +28,7 @@ Please check the path exist
 
 "$caffe_root\examples\VOC0712\VOC0712_test_lmdb"
 
-Download [pre-trained weights](https://drive.google.com/file/d/1bXZtB_wZBu1kOeagYtZgsjLq2CX0BGFD/view?usp=sharing), and save at $caffe_root\models\MobileNet
+Download [pre-trained weights](https://drive.google.com/open?id=1Xd_Baq1fbjNne_1DAJnR3-RoZ73x4QX_), and save at $caffe_root\models\MobileNet
 
 ```
 > cd $caffe_root/
