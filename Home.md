@@ -1,6 +1,6 @@
 # MobileNet-YOLO
 
-The purpose of this project was provide a platform which can change backbone easily. So I select the caffe framework and write down my training history here. If you have any new models of yolo , contribution is welcome 
+The purpose of this project was provide a platform which can change backbone easily. So I select the caffe framework and write down my training history here.
 
 Enjoy it
 
