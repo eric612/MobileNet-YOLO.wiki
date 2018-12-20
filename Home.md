@@ -1,3 +1,9 @@
+# MobileNet-YOLO
+
+The purpose of this project was provide a platform which can change backbone easily. So I select the caffe framework and write down my training document here. If you have any new models of yolo , contribution is welcome 
+
+Enjoy it
+
 ## Build
 1. Install [dependency](https://github.com/eric612/MobileNet-YOLO/wiki/Install-dependency)
 2. Following below command
