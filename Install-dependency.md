@@ -5,7 +5,9 @@
 	$ sudo apt-get install python-dev python-numpy libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libjasper-dev libdc1394-22-dev
 ```
 ### install opencv
+
 	download opencv-3.3.1 from web
+
 ```
 	$ cd opencv-3.3.1
 	$ mkdir build
