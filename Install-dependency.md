@@ -6,7 +6,7 @@
 ```
 ### install opencv
 
-	download opencv-3.3.1 from web
+download opencv-3.3.1 from web
 
 ```
 	$ cd opencv-3.3.1
