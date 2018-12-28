@@ -11,5 +11,5 @@ https://github.com/shirokunet/MobileNet-YOLO-Qt
 https://github.com/eric612/YoloV2-MobileNet-NCS
 
 https://github.com/lewes6369/TensorRT-Yolov3
-* Remember change type type: "DepthwiseConvolution" to type: "Convolution"
+* Remember change type: "DepthwiseConvolution" to type: "Convolution"
 * I have not try yet , but I think it can works
