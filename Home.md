@@ -52,7 +52,7 @@ Download [pre-trained weights](https://drive.google.com/open?id=1Xd_Baq1fbjNne_1
 
 ### Edge computing
 
-[ncnn,tensortRT,jetson tx 2 link](https://github.com/eric612/MobileNet-YOLO/wiki/Edge-computing)
+[ncnn,tensortRT,jetson tx 2](https://github.com/eric612/MobileNet-YOLO/wiki/Edge-computing) , ... , my collection link
 
 ### Issue
 
