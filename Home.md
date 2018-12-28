@@ -50,6 +50,10 @@ Download [pre-trained weights](https://drive.google.com/open?id=1Xd_Baq1fbjNne_1
 
 [An example python code to generate yolo prototxt](https://github.com/eric612/MnasNet-caffe/blob/master/testnet.py)
 
+### Edge computing
+
+[ncnn,tensortRT,jetson tx 2 link](https://github.com/eric612/MobileNet-YOLO/wiki/Edge-computing)
+
 ### Issue
 
 Here has some issue which I'm not sure my implement was correct , if you have answers , please let me know
