@@ -50,6 +50,10 @@ Download [pre-trained weights](https://drive.google.com/open?id=1Xd_Baq1fbjNne_1
 
 [An example python code to generate yolo prototxt](https://github.com/eric612/MnasNet-caffe/blob/master/testnet.py)
 
+### YOLOv3-Tiny
+
+See issue [#16](https://github.com/eric612/MobileNet-YOLO/issues/36)
+
 ### Edge computing
 
 [ncnn,tensortRT,jetson tx 2](https://github.com/eric612/MobileNet-YOLO/wiki/Edge-computing) , ... , my collection link
