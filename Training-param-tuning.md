@@ -43,7 +43,7 @@ If pre-trained weights use
 
 ## Loss do not convergence
 
-You can try below training trick
+You can try below training tricks
 
 * Decrease/Increase expand_param , batch sampler or jitter scale (data augmentation)
 * Set larger batch size
