@@ -61,3 +61,9 @@ See issue [#16](https://github.com/eric612/MobileNet-YOLO/issues/36)
 ### Others
 
 [Subtract and normalize](https://github.com/eric612/MobileNet-YOLO/wiki/Subtract-and-normalize)
+
+### Error message
+
+undefined reference to `TIFFReadRGBAStrip@LIBTIFF_4.0' and others
+
+https://github.com/BVLC/caffe/issues/1559
