@@ -4,7 +4,7 @@ There has two types data augmentation method for different application
 
 https://github.com/eric612/MobileNet-YOLO/issues/29
 
-For example , I will choose adaptive aspect ratio in fisheye videos which were pixel level geometry distortion 
+For example , I will choose adaptive aspect ratio in fisheye videos which were pixelwise geometry distortion 
 
 ##  keep aspect ratio
 
