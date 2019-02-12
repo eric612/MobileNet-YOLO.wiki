@@ -49,4 +49,4 @@ You can try below training tricks
 * Set larger batch size
 * Set lr_mult:0.1 or 0.2 and also decay_mult at first 0 ~ x layers (x is 10 for MobileNet) , base on your backbone network
 * Changes solver type 
-* Set rms_decay at 0.9~0.98 in solver prototxt (rmsprop only)
+* Set rms_decay at range 0.9~0.98 in solver prototxt (rmsprop only)
