@@ -41,7 +41,7 @@ If pre-trained weights use
 
   total_batch_size set to 32 at least , recommend to 64      ("MS-COCO")
 
-## Loss do not convergence
+## Loss do not convergence or not stable
 
 You can try below training tricks
 
@@ -49,3 +49,4 @@ You can try below training tricks
 * Set larger batch size
 * Set lr_mult:0.1 or 0.2 and also decay_mult at first 0 ~ x layers (x is 10 for MobileNet) , base on your backbone network
 * Changes solver type 
+* Set rms_decay at 0.9~0.98 in solver prototxt (rmsprop only)
