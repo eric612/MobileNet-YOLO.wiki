@@ -44,6 +44,10 @@ Download [pre-trained weights](https://drive.google.com/open?id=1Xd_Baq1fbjNne_1
 
 [How to create lmdb](https://github.com/eric612/MobileNet-YOLO/issues/24)
 
+https://github.com/eric612/MobileNet-YOLO/issues/47
+
+https://github.com/PiyalGeorge/MobileNet-YOLO/tree/master/models/yolov3
+
 [Parameter-tuning](https://github.com/eric612/MobileNet-YOLO/wiki/Training-param-tuning)
 
 [Generate anchors to increase performance](https://github.com/AlexeyAB/darknet/blob/master/scripts/gen_anchors.py)
