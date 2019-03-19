@@ -52,6 +52,14 @@ Download [pre-trained weights](https://drive.google.com/open?id=1Xd_Baq1fbjNne_1
 
 [An example python code to generate yolo prototxt](https://github.com/eric612/MnasNet-caffe/blob/master/testnet.py)
 
+### Knowledge Transfer	
+
+ I use the following training path to improve accuracy , and decrease lite version trainning time 
+
+ * First , train MobileNet-YOLOv3 on coco dataset (IOU_0.5 : [40.2 mAP](https://drive.google.com/file/d/1tVdLzBA5T_HjDQkJv2ldr99X-T_s5UMn/view?usp=sharing))	[How to use](https://github.com/eric612/MobileNet-YOLO/tree/master/data/cityscapes)
+* Second , train MobileNet-YOLOv3-Lite on coco dataset , pretrain weights use the first step output (IOU_0.5 : [38.9 mAP](https://drive.google.com/open?id=1O1dtD_wmcCM2pfi6CqEEdCmIT7JkHJXV))	
+* Finally , train MobileNet-YOLOv3-Lite on voc dataset , pretrain weights use the second step output (76.3 mAP)
+
 ### YOLOv3-Tiny
 
 See issue [#16](https://github.com/eric612/MobileNet-YOLO/issues/36)
