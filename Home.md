@@ -48,7 +48,7 @@ Download [pre-trained weights](https://drive.google.com/open?id=1Xd_Baq1fbjNne_1
 
 [Parameter-tuning](https://github.com/eric612/MobileNet-YOLO/wiki/Training-param-tuning)
 
-[Generate anchors to increase performance](https://github.com/AlexeyAB/darknet/blob/master/scripts/gen_anchors.py)
+[Generate anchors to increase performance](https://github.com/AlexeyAB/darknet/issues/1517)
 
 [An example python code to generate yolo prototxt](https://github.com/eric612/MnasNet-caffe/blob/master/testnet.py)
 
