@@ -22,7 +22,7 @@ Enjoy it
 ## Run demo 
 ```
 > cd $caffe_root/
-> sh demo_yolo_lite.sh
+> sh scripts/demo_yolo_lite.sh
 ```
 
 ## Training
@@ -40,7 +40,7 @@ Download [pre-trained weights](https://drive.google.com/open?id=1Xd_Baq1fbjNne_1
 
 ```
 > cd $caffe_root/
-> sh train_yolov3_lite.sh
+> sh scripts/train_yolov3_lite.sh
 ```
 ### Train your own dataset
 
