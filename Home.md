@@ -54,6 +54,10 @@ Download [pre-trained weights](https://drive.google.com/open?id=1Xd_Baq1fbjNne_1
 
 [An example python code to generate yolo prototxt](https://github.com/eric612/MnasNet-caffe/blob/master/testnet.py)
 
+### Model pruning
+
+https://github.com/eric612/MobileNet-YOLO/issues/167
+
 ### Knowledge Transfer	
 
  I use the following training path to improve accuracy , and decrease lite version trainning time 
