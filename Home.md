@@ -4,8 +4,6 @@ The purpose of this project was provide a platform which can change backbone eas
 
 Enjoy it
 
-[<img src="https://cdn-images-1.medium.com/max/738/1*G95uyokAH4JC5Ppvx4LmoQ@2x.png" width="150" height="30" >](https://www.buymeacoffee.com/wv6u8e5)
-
 ## Build
 1. Install [dependency](https://github.com/eric612/MobileNet-YOLO/wiki/Install-dependency)
 2. Following below command
