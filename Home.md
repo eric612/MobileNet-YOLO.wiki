@@ -16,6 +16,12 @@ Enjoy it
 > make -j4
 > make pycaffe
 ```
+### Build in Docker
+
+```
+docker pull eric612/mobilenet-yolo
+docker run -it eric612/mobilenet-yolo
+```
 
 ## Run demo 
 ```
