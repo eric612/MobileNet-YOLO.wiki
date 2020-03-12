@@ -6,6 +6,22 @@ https://github.com/eric612/MobileNet-YOLO/issues/29
 
 For example , I will choose adaptive aspect ratio in fisheye videos which were pixelwise geometry distortion 
 
+## BGR to RGB
+
+Convert channel in training and test phase , add parameter in prototxt 
+```
+layer {
+  name: "data"
+  type: "AnnotatedData"
+  ...
+  transform_param {
+    scale: ...
+    cvt_bgr2rgb: true 
+    ...
+  }
+  ...
+}
+```
 ##  keep aspect ratio
 
 This type may decrease accuracy when input size < 416 (compare with "Adaptive aspect ratio")
