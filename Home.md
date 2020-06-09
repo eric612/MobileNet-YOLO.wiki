@@ -30,7 +30,7 @@ docker run -it eric612/mobilenet-yolo
 ```
 
 ## Training
-Download [lmdb](https://drive.google.com/open?id=19pBP1NwomDvm43xxgDaRuj_X4KubwuCZ)
+Download [lmdb](https://mega.nz/file/Qs9FRTQb#qcw4Tdyj372Pd0V5cS-i_MUaZGUf7c0Q6_IDfnpvG7U)
 
 Unzip into $caffe_root/ 
 
